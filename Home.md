@@ -4,6 +4,6 @@ Survey is a custom [Teams message extension](https://docs.microsoft.com/en-us/mi
 
 ![Survey Template compose message screen](./images/SurveyTemplateCompose.gif)
 
-* [Solution overview](Solution-overview.md)
+* [Solution overview](Solution-overview)
 * Deploying the app
-    * [Deployment guide](Deployment-guide.md)
+    * [Deployment guide](Deployment-guide)

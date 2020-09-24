@@ -60,4 +60,4 @@ If you want to update the existing Survey Teams app with latest functionality -
 
 # Troubleshooting
 
-Please see our [Troubleshooting](Troubleshooting.md) page.
+Please see our [Troubleshooting](Troubleshooting) page.
