@@ -14,3 +14,5 @@ The app package contains the following -
 ## Survey App data storage 
 
 Your Microsoft 365 subscription is leveraged to store the data collected as part of the Survey app in form of Survey question & options, Survey responses and Survey results.
+
+Note: Survey app is currently not supported for customers with M365 billing region as Canada, South Africa and United Arab Emirates because of data residency issues.
