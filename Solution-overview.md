@@ -2,7 +2,7 @@ Survey app uses your Microsoft 365 subscription to host the app and to store any
 
 ## Survey App package
 
-The Survey message extension app is implemented as a React application. Survey app views are built using UI components from [NorthStar UI](https://github.com/stardust-ui/react) and [Office UI Fabric React](https://github.com/OfficeDev/office-ui-fabric-react).
+The Survey message extension app is implemented as a React application. Survey app views are built using UI components from [NorthStar UI](https://fluentsite.z22.web.core.windows.net/) and [Office UI Fabric React](https://github.com/OfficeDev/office-ui-fabric-react).
 
 The app package contains the following -
 

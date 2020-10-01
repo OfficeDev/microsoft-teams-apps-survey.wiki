@@ -7,3 +7,7 @@ Survey is a custom [Teams message extension](https://docs.microsoft.com/en-us/mi
 * [Solution overview](Solution-overview)
 * Deploying the app
     * [Deployment guide](Deployment-guide)
+    * [Troubleshooting](Troubleshooting)
+    * [Continuous Deployment](Continuous-deployment)
+* [Extending Survey App Template](Taking-it-further)
+* [FAQs](Frequently-asked-questions)
