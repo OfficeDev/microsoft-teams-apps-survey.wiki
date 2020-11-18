@@ -18,6 +18,6 @@ Edit functionality of Survey is currently not supported. As a workaround, you ca
 * Character limit for a Survey MCQ, text question is 240 characters. And for a Survey answer, it is 360 characters.
 * Allowed values for a Survey numeric question are 0- 999999999999999.
 
-## How many choices can be added for a Survey MCQ question? 
+## How many choices can be added for a Survey multiple choice question? 
 
-You can add as many as 10 choices to a poll question. At least 2 choices are required while creating a poll.
+You can add as many as 10 choices to a multiple choice question. At least 2 choices are required while creating a multiple choice question.
