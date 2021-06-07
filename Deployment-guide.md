@@ -151,11 +151,7 @@ To update existing Survey Teams app package -
     
        ```Update-ActionPackage -PackageZipFilePath .\..\bundle\MSTeamsApp.zip```
      
-1. On success, your Survey app will automatically get updated to the latest version. You can confirm this by checking the version by following these steps -
-    
-    * Click on options "..." next to chat/team name where the app is installed.
-    * Select "Manage apps" for chat. For team, select "Manage team" and go to Apps tab.
-    * Click on the app and confirm the updated version in "About" page.
+1. On success, your Survey app will automatically get updated to the latest version.
 
 # Troubleshooting
 
